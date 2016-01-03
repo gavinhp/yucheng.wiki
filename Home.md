@@ -6,4 +6,4 @@ Welcome to the yucheng wiki!
 
 
 ## 高并发系统架构
-[服务化之回忆中心](uic)
+[服务化之会员中心](uic)
