@@ -1,5 +1,8 @@
 java，基于TCP的分布式服务框架，我一直没有找到开源中非常好的。阿里的HSF一直没有开源，thrift感觉太重。dubbo是一个很不错的选择。
-如果要采用http方式的服务框架，开源界有很多选择，这里不描述；
 
 [dubbo(分布式服务框架)](http://dubbo.io/)
+
+
+dubbo目前不支持跨语言，如果有跨语言需求，thrift是不错选择；protobuf consul infra hprose+swoole dubbox netflix eureka还有很多可选方案；
+
 
