@@ -3,6 +3,6 @@ java，基于TCP的分布式服务框架，我一直没有找到开源中非常�
 [dubbo(分布式服务框架)](http://dubbo.io/)
 
 
-dubbo目前不支持跨语言，如果有跨语言需求，thrift是不错选择；protobuf consul infra hprose+swoole dubbox netflix eureka还有很多可选方案；
+dubbo目前不支持跨语言，如果有跨语言需求，thrift是不错选择；protobuf zipkin consul infra hprose+swoole dubbox netflix eureka还有很多可选方案；
 
 
